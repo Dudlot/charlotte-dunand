@@ -4,7 +4,8 @@ import CookieSettingsLink from '@/components/ui/CookieSettingsLink';
 import CurrencySwitcher from '@/components/ui/CurrencySwitcher';
 import { getCurrency } from '@/lib/currency';
 
-export default async function Footer() {
+// showCurrencySwitcher : masqué sur les pages à prix fixe dans une seule devise (ex. /socle)
+export default async function Footer({ showCurrencySwitcher = true }: { showCurrencySwitcher?: boolean } = {}) {
   const currency = await getCurrency();
 
   return (
@@ -30,8 +31,12 @@ export default async function Footer() {
               <Link href='/journal' className='block py-1'>Journal</Link>
               <Link href='/shop/audit-digital' className='block py-1'>Audit digital</Link>
               <Link href='/agences' className='block py-1'>Vous êtes une agence ?</Link>
-              <br />
-              <CurrencySwitcher current={currency} />
+              {showCurrencySwitcher && (
+                <>
+                  <br />
+                  <CurrencySwitcher current={currency} />
+                </>
+              )}
 
             </div>
             <div className='flex-1 text-left sm:text-right'>
