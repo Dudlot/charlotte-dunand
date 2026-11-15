@@ -962,6 +962,225 @@ gap: 1.25rem;
   }
 }
 
+/**** ---- Socle ---- ****/
+/* Reprend les tailles des pages Agences ; seuls les éléments propres à la page sont définis ici */
+.socle-lead {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.socle-lead + .socle-lead {
+  margin-top: 0.75rem;
+}
+
+.socle-cta-note {
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.socle-banner {
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.socle-banner span {
+  color: var(--cerise);
+}
+
+.socle-h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  padding-bottom: 1rem;
+}
+
+.socle-strong {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Parcours et tarifs : cartes au trait cerise, comme .stuff-item */
+.socle-card,
+.socle-price-card {
+  border: 1px solid var(--cerise);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  width: 100%;
+}
+
+.socle-card-dark {
+  border: 1px solid #fff;
+  border-radius: 1.25rem;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  width: 100%;
+}
+
+.socle-card ul.custom-list li,
+.socle-card-dark ul.custom-list li {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.socle-card-dark ul.custom-list li::before {
+  background-color: #fff;
+}
+
+.socle-price {
+  color: var(--cerise);
+  padding-bottom: 1rem;
+  line-height: 1.1;
+}
+
+.socle-vat {
+  font-size: 0.85rem;
+  color: #5a4a49;
+  padding-top: 1.25rem;
+}
+
+/* Tableau avant / après */
+.socle-compare {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.socle-compare th {
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0 1.5rem 1rem 0;
+  border-bottom: 1px solid #fff;
+}
+
+.socle-compare td {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  padding: 1.25rem 1.5rem 1.25rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  vertical-align: top;
+  width: 50%;
+}
+
+.socle-compare td + td {
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .socle-compare thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .socle-compare,
+  .socle-compare tbody,
+  .socle-compare tr,
+  .socle-compare td {
+    display: block;
+    width: 100%;
+  }
+
+  .socle-compare tr {
+    border: 1px solid #fff;
+    border-radius: 1.25rem;
+    padding: 1.25rem 1.5rem;
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+
+  .socle-compare tr + tr {
+    margin-top: 1rem;
+  }
+
+  .socle-compare td {
+    border: 0;
+    padding: 0;
+    font-size: 1rem;
+  }
+
+  .socle-compare td + td {
+    padding-top: 1rem;
+  }
+
+  .socle-compare td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-bottom: 0.25rem;
+  }
+}
+
+/* Témoignage (affiché seulement s'il existe) */
+.socle-testimonial {
+  border-left: 3px solid var(--cerise);
+  padding: 0.25rem 0 0.25rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.socle-testimonial p {
+  font-size: 1.35rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.socle-testimonial figcaption {
+  font-size: 0.95rem;
+  padding-top: 0.75rem;
+}
+
+/* FAQ sur fond clair */
+.socle-faq .faq-item {
+  border-color: var(--froid);
+  padding-bottom: 0;
+}
+
+.socle-faq-question {
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.socle-faq-question button:focus-visible {
+  outline: 2px solid var(--cerise);
+  outline-offset: 4px;
+}
+
+@media (max-width: 500px) {
+  .socle-banner {
+    font-size: 1.75rem;
+  }
+  .socle-h3,
+  .socle-strong {
+    font-size: 1.25rem;
+  }
+  .socle-card,
+  .socle-card-dark,
+  .socle-price-card {
+    padding: 1.5rem;
+  }
+  .socle-card ul.custom-list li,
+  .socle-card-dark ul.custom-list li,
+  .socle-faq-question {
+    font-size: 1rem;
+  }
+  .socle-cta-note {
+    font-size: 0.85rem;
+  }
+  .socle-testimonial p {
+    font-size: 1.15rem;
+  }
+}
+
 /**** ---- Responsive ---- ****/
 @media (max-width: 500px) { 
   h1, .h1 {
