@@ -4,7 +4,7 @@
 import type { TestimonialContent } from '@/components/socle/Testimonial';
 
 // Formulaire de sélection Tally (popup). Seul endroit où l'ID est défini.
-export const SOCLE_TALLY_ID = 'TALLY_FORM_ID';
+export const SOCLE_TALLY_ID = 'je6NZx';
 
 export const SEO = {
   title: "Socle : votre site, vos outils et l'IA, tenus avec vous",

@@ -32,7 +32,8 @@ export default function SocleCta({ location, note, tone = 'light', align = 'star
     if (tally) {
       tally.openPopup(SOCLE_TALLY_ID, {
         layout: 'modal',
-        width: 700,
+        width: 800,
+        emoji: { text: '👋', animation: 'wave' },
         hiddenFields: { source: 'socle', emplacement: location },
       });
     } else {
