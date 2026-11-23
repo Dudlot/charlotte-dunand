@@ -24,7 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = getArticle((await params).slug);
   if (!article) return {};
 
-  const { title, excerpt, date, tag } = article.frontmatter;
+  const { excerpt, date, tag } = article.frontmatter;
+  const title = article.frontmatter.seoTitle ?? article.frontmatter.title;
   const image = existingImage(article.frontmatter.image) ?? '/opengraph.jpg';
 
   return {

@@ -4,6 +4,7 @@ import matter from 'gray-matter';
 
 export interface ArticleFrontmatter {
   title: string;
+  seoTitle?: string; // balise <title> et partage, si différent du titre affiché
   date: string;
   tag: string;
   excerpt: string;
